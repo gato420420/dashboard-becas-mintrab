@@ -1,0 +1,729 @@
+﻿no,sexo,edad,pueblo_pertenencia,discapacidad,nivel_educativo,profesion,departamento,municipio,fecha_inicio_beca,fecha_fin_beca,puesto,se_quedo_laborando,duracion_beca_dias,cohorte_inicio,grupo_etario
+1,Hombre,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-02-03,2025-05-31,Asistente administrativo,No,117,2025-02,18-24
+2,Mujer,25.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Olintepeque,2025-02-03,2025-05-31,Operario agroindustrial,No,117,2025-02,25-29
+3,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Santa Lucía Cotzumalguapa,2025-02-03,2025-05-31,Auxiliar de limpieza,No,117,2025-02,18-24
+4,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Santa Lucía Cotzumalguapa,2025-02-03,2025-05-31,Auxiliar de limpieza,No,117,2025-02,18-24
+5,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Santa Lucía Cotzumalguapa,2025-02-03,2025-05-31,Auxiliar de limpieza,Sí,117,2025-02,18-24
+6,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Escuintla,2025-02-03,2025-05-31,Auxiliar de limpieza y mantenimiento,No,117,2025-02,18-24
+7,Mujer,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Santa Lucía Cotzumalguapa,2025-02-03,2025-05-31,Auxiliar de bodega,Sí,117,2025-02,18-24
+8,Hombre,22.0,Mestizo,No especificado,Primaria completa,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Bodeguero,No,117,2025-02,18-24
+9,Mujer,24.0,Mestizo,No especificado,Primaria completa,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Dibujante,Sí,117,2025-02,18-24
+10,Hombre,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Asistente de residente,Sí,117,2025-02,18-24
+11,Hombre,25.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Supervisor Jr.,No,117,2025-02,25-29
+12,Mujer,19.0,Mestizo,No especificado,Primaria completa,Estudiante,Guatemala,Amatitlán,2025-02-03,2025-05-31,Auxiliar administrativo,No,117,2025-02,18-24
+13,Mujer,19.0,Maya,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-02-03,2025-05-31,Encargada de pasillo de tienda,Sí,117,2025-02,18-24
+14,Mujer,19.0,Maya,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-02-03,2025-05-31,Encargada de pasillo de tienda,Sí,117,2025-02,18-24
+15,Mujer,19.0,Maya,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-02-03,2025-05-31,Encargada de pasillo de tienda,Sí,117,2025-02,18-24
+16,Hombre,19.0,Maya,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-02-03,2025-05-31,Encargada de pasillo de tienda,Sí,117,2025-02,18-24
+17,Mujer,20.0,Maya,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-02-03,2025-05-31,Encargada de pasillo de tienda,Sí,117,2025-02,18-24
+18,Mujer,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-02-03,2025-05-31,Encargada de pasillo de tienda,Sí,117,2025-02,18-24
+19,Hombre,20.0,Maya,No especificado,Universitario en curso,Estudiante,Chimaltenango,Chimaltenango,2025-02-03,2025-05-31,Encargada de pasillo de tienda,Sí,117,2025-02,18-24
+20,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-02-03,2025-02-14,Encargada de pasillo de tienda,No,11,2025-02,18-24
+21,Hombre,20.0,Mestizo,No especificado,Licenciatura completa,Estudiante,Chimaltenango,Chimaltenango,2025-02-03,2025-02-23,Encargada de pasillo de tienda,No,20,2025-02,18-24
+22,Hombre,24.0,Maya,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-02-03,2025-05-31,Encargada de pasillo de tienda,No,117,2025-02,18-24
+23,Hombre,21.0,Maya,No especificado,No especificado,Estudiante,Chimaltenango,Chimaltenango,2025-02-03,2025-05-31,Encargada de pasillo de tienda,Sí,117,2025-02,18-24
+24,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Auxiliar de reclutamiento y selección,No,117,2025-02,18-24
+25,Mujer,20.0,Mestizo,No especificado,Diversificado incompleto,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Auxiliar de reclutamiento y selección,No,117,2025-02,18-24
+26,Mujer,23.0,Mestizo,No especificado,Universitario en curso,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Auxiliar de reclutamiento y selección,No,117,2025-02,18-24
+27,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-03-31,Auxiliar de reclutamiento y selección,No,56,2025-02,18-24
+28,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-19,Mercaderista,No,105,2025-02,18-24
+29,Hombre,23.0,Mestizo,No especificado,No especificado,Estudiante,Guatemala,Guatemala,2025-02-03,2025-02-28,Mercaderista,No,25,2025-02,18-24
+30,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-04-09,Mercaderista,No,65,2025-02,18-24
+31,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-03-06,Mercaderista,No,31,2025-02,18-24
+32,Mujer,21.0,Mestizo,No especificado,Básico completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-04-05,Mercaderista,No,61,2025-02,18-24
+33,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-04-01,Mercaderista,No,57,2025-02,18-24
+34,Mujer,24.0,Mestizo,No especificado,Diversificado incompleto,Estudiante,Guatemala,Guatemala,2025-02-03,2025-03-31,Mercaderista,No,56,2025-02,18-24
+35,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-19,Mercaderista,No,105,2025-02,18-24
+36,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Mercaderista,No,117,2025-02,18-24
+37,Mujer,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-03-31,Mercaderista,No,56,2025-02,18-24
+38,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-02-28,Mercaderista,No,25,2025-02,18-24
+39,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-02-28,Mercaderista,No,25,2025-02,18-24
+40,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Jalapa,Jalapa,2025-02-03,2025-03-20,Dependiente de mostrador,No,45,2025-02,18-24
+41,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Jalapa,Jalapa,2025-02-03,2025-05-31,Dependiente de mostrador,Sí,117,2025-02,18-24
+42,Hombre,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-02-03,2025-05-31,Auxiliar de panadería,Sí,117,2025-02,18-24
+43,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-02-03,2025-05-31,Auxiliar de panadería,Sí,117,2025-02,18-24
+44,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Auxiliar contable,No,117,2025-02,18-24
+45,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Asistente de Reclutamiento,Sí,117,2025-02,18-24
+46,Hombre,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Digitador de Datos,No,117,2025-02,18-24
+47,Hombre,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,San Miguel Petapa,2025-02-03,2025-05-31,Digitador de Datos,No,117,2025-02,18-24
+48,Hombre,30.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Asistente de tesorería y patrimonio,Sí,117,2025-02,30-64
+49,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Totonicapán,San Francisco el Alto,2025-02-03,2025-05-31,Asesor de créditos,Sí,117,2025-02,18-24
+50,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Tecpán,2025-02-03,2025-05-31,Secretaria Receptora Rotativa,Sí,117,2025-02,18-24
+51,Mujer,25.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Auxiliar de soporte IT,Sí,117,2025-02,25-29
+52,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Auxiliar de créditos y cobros,Sí,117,2025-02,18-24
+53,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Auxiliar a pago a proveedores,Sí,117,2025-02,18-24
+54,Hombre,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-02-03,2025-05-31,Encargado de pasillo de tienda,Sí,117,2025-02,18-24
+55,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-02-03,2025-05-31,Encargado de pasillo de tienda,Sí,117,2025-02,18-24
+56,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Coatepeque,2025-02-03,2025-04-30,Asesor financiero,No,86,2025-02,18-24
+57,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quiché,Santa Cruz del Quiché,2025-02-03,2025-05-14,Receptor pagador,No,100,2025-02,18-24
+58,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Coatepeque,2025-02-03,2025-05-31,Asesor financiero,Sí,117,2025-02,18-24
+59,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-02-03,2025-05-31,Receptor pagador,Sí,117,2025-02,18-24
+60,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-02-03,2025-03-14,Receptor pagador,No,39,2025-02,18-24
+61,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Totonicapán,Totonicapán,2025-02-03,2025-05-31,Receptor pagador,Sí,117,2025-02,18-24
+62,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Totonicapán,Totonicapán,2025-02-03,2025-05-31,Receptor pagador,No,117,2025-02,18-24
+63,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Totonicapán,Totonicapán,2025-02-03,2025-05-31,Receptor pagador,No,117,2025-02,18-24
+64,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Mixco,2025-02-03,2025-05-31,Auxiliar de control de calidad ,Sí,117,2025-02,18-24
+65,Mujer,17.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Gestor de cobros,No,117,2025-02,15-17
+66,Mujer,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Gestor de cobros,Sí,117,2025-02,18-24
+67,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Gestor de cobros,No,117,2025-02,18-24
+68,Hombre,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Gestor de cobros,Sí,117,2025-02,18-24
+69,Mujer,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-02-28,Gestor de cobros,No,25,2025-02,18-24
+70,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Gestor de cobros,No,117,2025-02,18-24
+71,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Gestor de cobros,No,117,2025-02,18-24
+72,Hombre,21.0,Mestizo,No especificado,Básico completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-03-31,Ayudante de Cocina,No,56,2025-02,18-24
+73,Hombre,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Ayudante de Cocina,Sí,117,2025-02,18-24
+74,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Mesera,Sí,117,2025-02,18-24
+75,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-08,Mesera,No,94,2025-02,18-24
+76,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Asistente de Marketing,No,117,2025-02,18-24
+77,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-03-31,Asistente de reclutamiento,No,56,2025-02,18-24
+78,Hombre,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Escuintla,2025-02-03,2025-05-31,Técnico de laboratorio,Sí,117,2025-02,18-24
+79,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-04-09,Técnico de laboratorio,No,65,2025-02,18-24
+80,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-04-09,Promotor de Ventas,No,65,2025-02,18-24
+81,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-04-09,Auxiliar de enfermería,No,65,2025-02,18-24
+82,Hombre,19.0,Mestizo,No especificado,Básico completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Auxiliar de enfermería,Sí,117,2025-02,18-24
+83,Mujer,22.0,Maya,No especificado,Básico completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Auxiliar de enfermería,Sí,117,2025-02,18-24
+84,Mujer,24.0,Mestizo,No especificado,Básico completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-03-24,Auxiliar de enfermería,No,49,2025-02,18-24
+85,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Auxiliar de enfermería,No,117,2025-02,18-24
+86,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Técnico digital de mercadeo y relaciones públicas,No,117,2025-02,18-24
+87,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Petén,Santa Ana,2025-02-03,2025-05-31,Cajera,Sí,117,2025-02,18-24
+88,Hombre,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Petén,Santa Ana,2025-02-03,2025-05-31,Dependiente de mostrador,Sí,117,2025-02,18-24
+89,Mujer,23.0,Maya,No especificado,Diversificado completo,Estudiante,Sololá,Sololá,2025-02-03,2025-05-31,Asistente administrativo,No,117,2025-02,18-24
+90,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Escuintla,2025-02-03,2025-05-31,Asistente de oficina,No,117,2025-02,18-24
+91,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Escuintla,2025-02-03,2025-05-31,Asistente Administrativo,Sí,117,2025-02,18-24
+92,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Jalapa,Jalapa,2025-02-03,2025-05-31,Aprendiz de estilista,No,117,2025-02,18-24
+93,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Jalapa,Jalapa,2025-02-03,2025-05-31,Aprendiz de estilista,No,117,2025-02,18-24
+94,Mujer,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Jalapa,Jalapa,2025-02-03,2025-05-31,Aprendiz de estilista,No,117,2025-02,18-24
+95,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Auxiliar de Barismo y Cafetería,No,117,2025-02,18-24
+96,Hombre,21.0,Ladino,No especificado,Diversificado completo,Estudiante,El Progreso,Guastatoya,2025-02-03,2025-05-31,Analista contable,Sí,117,2025-02,18-24
+97,Hombre,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Mixco,2025-02-03,2025-05-31,Auxiliar contable,Sí,117,2025-02,18-24
+98,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Auxiliar contable,Sí,117,2025-02,18-24
+99,Mujer,20.0,Ladino,No especificado,Primaria completa,Estudiante,Guatemala,Mixco,2025-02-03,2025-05-31,Ejecutivo de cobros,Sí,117,2025-02,18-24
+100,Mujer,20.0,Ladino,No especificado,Básico completo,Estudiante,Guatemala,San Miguel Petapa,2025-02-03,2025-05-31,Ejecutivo de cobros,Sí,117,2025-02,18-24
+101,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-03-31,Ejecutivo de cobros,No,56,2025-02,18-24
+102,Mujer,21.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Ejecutivo de cobros,Sí,117,2025-02,18-24
+103,Mujer,21.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Chinautla,2025-02-03,2025-05-31,Ejecutivo de cobros,Sí,117,2025-02,18-24
+104,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Mixco,2025-02-03,2025-05-31,Ejecutivo de cobros,No,117,2025-02,18-24
+105,Mujer,24.0,Ladino,No especificado,Básico completo,Estudiante,Guatemala,Vila Nueva,2025-02-03,2025-05-31,Asistente de Investigación,Sí,117,2025-02,18-24
+106,Mujer,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-15,Ejecutivo de cobros,No,101,2025-02,18-24
+107,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Chinautla,2025-02-03,2025-04-30,Ejecutivo de cobros,No,86,2025-02,18-24
+108,Mujer,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Villa Nueva,2025-02-03,2025-03-31,Ejecutivo de cobros,No,56,2025-02,18-24
+109,Mujer,20.0,Ladino,No especificado,Primaria completa,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Ejecutivo de cobros,Sí,117,2025-02,18-24
+110,Mujer,25.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Ejecutivo de cobros,Sí,117,2025-02,25-29
+111,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Ejecutivo de cobros,Sí,117,2025-02,18-24
+112,Mujer,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Ejecutivo de cobros,Sí,117,2025-02,18-24
+113,Hombre,20.0,Maya,No especificado,Diversificado completo,Estudiante,Totonicapán,Santa Lucia la Reforma,2025-02-03,2025-05-31,portero conserje,Sí,117,2025-02,18-24
+114,Mujer,22.0,Maya,No especificado,Diversificado completo,Estudiante,Sololá,Sololá,2025-02-03,2025-05-31,Receptor pagador,Sí,117,2025-02,18-24
+115,Hombre,21.0,Maya,No especificado,Diversificado completo,Estudiante,Totonicapán,Momostenango,2025-02-03,2025-05-31,Ejecutivo de negocios,No,117,2025-02,18-24
+116,Hombre,23.0,Ladino,No especificado,Diversificado completo,Estudiante,Totonicapán,Momostenango,2025-02-03,2025-05-31,Asesor de crédito,Sí,117,2025-02,18-24
+117,Hombre,22.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-02-03,2025-05-31,Asistente de Ventas Jr,No,117,2025-02,18-24
+118,Mujer,21.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael las Flores,2025-02-03,2025-05-31,Ayudante de bodega,No,117,2025-02,18-24
+119,Mujer,20.0,Ladino,No especificado,Primaria completa,Estudiante,Santa Rosa,San Rafael las Flores,2025-02-03,2025-05-31,Auxiliar de contabilidad,No,117,2025-02,18-24
+120,Mujer,21.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael las Flores,2025-02-03,2025-05-31,Auxiliar de contabilidad,No,117,2025-02,18-24
+121,Hombre,21.0,Ladino,No especificado,Primaria completa,Estudiante,Santa Rosa,Santa Rosa,2025-02-03,2025-05-31,Auxiliar de planilla,No,117,2025-02,18-24
+122,Mujer,19.0,Ladino,No especificado,Básico completo,Estudiante,Santa Rosa,San Rafael las Flores,2025-02-03,2025-05-31,Auxiliar de administración,No,117,2025-02,18-24
+123,Hombre,25.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael las Flores,2025-02-03,2025-05-31,Logística,No,117,2025-02,25-29
+124,Mujer,24.0,Ladino,No especificado,Primaria completa,Estudiante,Jalapa,Mataquescuintla,2025-02-03,2025-05-31,Auxiliar de administración,No,117,2025-02,18-24
+125,Hombre,23.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael las Flores,2025-02-03,2025-05-31,Logística,No,117,2025-02,18-24
+126,Hombre,24.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael las Flores,2025-02-03,2025-05-31,Logística,Sí,117,2025-02,18-24
+127,Mujer,22.0,Ladino,No especificado,Básico incompleto,Estudiante,Santa Rosa,San Rafael las Flores,2025-02-03,2025-05-31,Auxiliar de bodega,No,117,2025-02,18-24
+128,Mujer,22.0,Ladino,No especificado,Básico completo,Estudiante,Santa Rosa,San Rafael las Flores,2025-02-03,2025-05-31,Auxiliar de bodega,No,117,2025-02,18-24
+129,Mujer,20.0,Ladino,No especificado,Básico completo,Estudiante,Santa Rosa,San Rafael las Flores,2025-02-03,2025-05-31,Limpieza,No,117,2025-02,18-24
+130,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Petén,Poptún,2025-02-03,2025-05-31,Asesor en Categoría de Electricidad,Sí,117,2025-02,18-24
+131,Hombre,20.0,Ladino,No especificado,Primaria incompleta,Estudiante,Guatemala,Villa Canales,2025-02-03,2025-03-31,Contador auxiliar,No,56,2025-02,18-24
+132,Mujer,20.0,Ladino,No especificado,Primaria incompleta,Estudiante,Guatemala,Villa Canales,2025-02-03,2025-05-31,Contador auxiliar,Sí,117,2025-02,18-24
+133,Mujer,21.0,Mestizo,No especificado,Primaria completa,Estudiante,Escuintla,Escuintla,2025-03-03,2025-06-30,Auxiliar de mantenimiento y conserjería,Sí,119,2025-03,18-24
+134,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Escuintla,2025-03-03,2025-06-30,Auxiliar de mantenimiento y conserjería,Sí,119,2025-03,18-24
+135,Mujer,25.0,Mestizo,No especificado,Primaria incompleta,Estudiante,Escuintla,Escuintla,2025-03-03,2025-06-30,Auxiliar de mantenimiento y conserjería,Sí,119,2025-03,25-29
+136,Mujer,23.0,Mestizo,No especificado,Primaria completa,Estudiante,Escuintla,Escuintla,2025-03-03,2025-06-30,Auxiliar de mantenimiento y conserjería,Sí,119,2025-03,18-24
+137,Mujer,19.0,Mestizo,No especificado,Primaria completa,Estudiante,Escuintla,Escuintla,2025-03-03,2025-06-30,Auxiliar de mantenimiento y conserjería,Sí,119,2025-03,18-24
+138,Mujer,18.0,Mestizo,No especificado,Primaria completa,Estudiante,Escuintla,Santa Lucia Cotzumalguapa,2025-03-03,2025-06-30,Auxiliar de mantenimiento,Sí,119,2025-03,18-24
+139,Hombre,19.0,Mestizo,No especificado,Básico completo,Estudiante,Escuintla,Escuintla,2025-03-03,2025-06-30,Auxiliar administrativo,Sí,119,2025-03,18-24
+140,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Santa Lucia Cotzumalguapa,2025-03-03,2025-06-30,Auxiliar de mantenimiento,Sí,119,2025-03,18-24
+141,Mujer,21.0,Ladino,No especificado,Diversificado completo,Estudiante,Escuintla,Escuintla,2025-03-03,2025-03-31,Auxiliar administrativo,No,28,2025-03,18-24
+142,Mujer,20.0,Maya,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-03-03,2025-06-30,Auxiliar contable,Sí,119,2025-03,18-24
+143,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-30,Auxiliar de reclutamiento y selección,No,119,2025-03,18-24
+144,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Jalapa,Jalapa,2025-03-03,2025-06-30,Vendedora,No,119,2025-03,18-24
+145,Mujer,20.0,Maya,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-03-03,2025-06-30,Encargado de pasillo de tienda,Sí,119,2025-03,18-24
+146,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-03-03,2025-03-12,Encargado de pasillo de tienda,No,9,2025-03,18-24
+147,Mujer,19.0,Maya,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-03-03,2025-06-30,Encargado de pasillo de tienda,Sí,119,2025-03,18-24
+148,Mujer,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-03-03,2025-06-30,Asistente administrativa,Sí,119,2025-03,18-24
+149,Hombre,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Jutiapa,Jutiapa,2025-03-03,2025-06-30,Camarero,No,119,2025-03,18-24
+150,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Jutiapa,Jutiapa,2025-03-03,2025-06-30,Camarera,No,119,2025-03,18-24
+151,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-30,Trainee de Automatizaciones,No,119,2025-03,18-24
+152,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-30,Trainee Administrativo,No,119,2025-03,18-24
+153,Mujer,19.0,Maya,No especificado,Diversificado completo,Estudiante,Quiché,Santa Cruz del Quiché,2025-03-03,2025-06-30,Receptor Pagador,No,119,2025-03,18-24
+154,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-03-03,2025-06-30,Asesor de Créditos,Sí,119,2025-03,18-24
+155,Hombre,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Retalhuleu,Retalhuleu,2025-03-03,2025-06-30,Asesor de Créditos,Sí,119,2025-03,18-24
+156,Hombre,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Coatepeque,2025-03-03,2025-06-30,Asesor de Créditos,Sí,119,2025-03,18-24
+157,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-03-03,2025-06-30,Asesor de Créditos,Sí,119,2025-03,18-24
+158,Hombre,20.0,Maya,No especificado,Diversificado completo,Estudiante,Sololá,Santa Lucia Utatlán,2025-03-03,2025-06-30,Asesor de Créditos,Sí,119,2025-03,18-24
+159,Hombre,19.0,Maya,No especificado,Diversificado completo,Estudiante,Totonicapán,Totonicapán,2025-03-03,2025-06-30,Asesor de Créditos,Sí,119,2025-03,18-24
+160,Hombre,19.0,Maya,No especificado,No especificado,Estudiante,Totonicapán,Totonicapán,2025-03-03,2025-06-30,Receptor pagador,Sí,119,2025-03,18-24
+161,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Coatepeque,2025-03-03,2025-06-30,Receptor Pagador,Sí,119,2025-03,18-24
+162,Mujer,23.0,Maya,No especificado,Diversificado completo,Estudiante,Totonicapán,Totonicapán,2025-03-03,2025-06-30,Asesor financiero,No,119,2025-03,18-24
+163,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Suchitepéquez,Mazatenango,2025-03-03,2025-06-30,Asesor de Créditos,Sí,119,2025-03,18-24
+164,Mujer,22.0,Maya,No especificado,Diversificado completo,Estudiante,Quiché,Santa Cruz del Quiché,2025-03-03,2025-06-30,Asesor financiero,No,119,2025-03,18-24
+165,Mujer,25.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-30,Asistente de recursos humanos,Sí,119,2025-03,25-29
+166,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-30,Gestor de cobros,No,119,2025-03,18-24
+167,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-30,Gestor de cobros,Sí,119,2025-03,18-24
+168,Hombre,19.0,Mestizo,No especificado,Primaria completa,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-30,Gestor de cobros,No,119,2025-03,18-24
+169,Mujer,21.0,Mestizo,No especificado,Primaria completa,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-30,Gestor de cobros,No,119,2025-03,18-24
+170,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-03-03,2025-06-30,Enfermera,No,119,2025-03,18-24
+171,Mujer,20.0,Maya,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-03-03,2025-06-30,Auxiliar de enfermería,No,119,2025-03,18-24
+172,Mujer,19.0,Mestizo,No especificado,Primaria completa,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-02,Asesora de Ventas,No,91,2025-03,18-24
+173,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-03-03,2025-04-16,Asesora de Ventas,No,44,2025-03,18-24
+174,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-30,Asesora de Ventas,Sí,119,2025-03,18-24
+175,Hombre,24.0,Ladino,No especificado,Diversificado completo,Estudiante,Petén,San Benito,2025-03-03,2025-06-30,Analista en Marketing y Redes Sociales,Sí,119,2025-03,18-24
+176,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Petén,Las Flores,2025-03-03,2025-06-30,Analista en Marketing y Redes Sociales,Sí,119,2025-03,18-24
+177,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-03-03,2025-03-18,Auxiliar de Mantenimiento,No,15,2025-03,18-24
+178,Hombre,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-03-03,2025-03-18,Auxiliar de mantenimiento,No,15,2025-03,18-24
+179,Hombre,19.0,Mestizo,No especificado,Universitario en curso,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-30,Auxiliar de Bodega,Sí,119,2025-03,18-24
+180,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Escuintla,2025-03-03,2025-06-30,Auxiliar contable,No,119,2025-03,18-24
+181,Mujer,24.0,Mestizo,No especificado,Licenciatura completa,Estudiante,Escuintla,Escuintla,2025-03-03,2025-06-30,Auxiliar de enfermería,Sí,119,2025-03,18-24
+182,Hombre,22.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-30,Ejecutivo de Cobros,Sí,119,2025-03,18-24
+183,Mujer,22.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-03-03,2025-03-25,Ejecutivo de Cobros,No,22,2025-03,18-24
+184,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-30,Ejecutivo de Cobros,No,119,2025-03,18-24
+185,Mujer,22.0,Ladino,No especificado,Diversificado incompleto,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-30,Ejecutivo de Cobros,Sí,119,2025-03,18-24
+186,Mujer,20.0,Ladino,No especificado,Universitario en curso,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-30,Ejecutivo de Cobros,Sí,119,2025-03,18-24
+187,Hombre,22.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-30,Digitador,No,119,2025-03,18-24
+188,Mujer,22.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-30,Ejecutivo de Cobros,No,119,2025-03,18-24
+189,Mujer,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-30,Digitador,No,119,2025-03,18-24
+190,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-30,Digitador,No,119,2025-03,18-24
+191,Mujer,22.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-03-03,2025-03-15,Ejecutivo de Cobros,No,12,2025-03,18-24
+192,Hombre,21.0,Ladino,No especificado,Básico completo,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-30,Bodeguero,Sí,119,2025-03,18-24
+193,Hombre,22.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-30,Bodeguero,No,119,2025-03,18-24
+194,Hombre,19.0,Ladino,No especificado,Diversificado incompleto,Estudiante,Guatemala,Guatemala,2025-03-03,2025-06-30,Asistente de operaciones,Sí,119,2025-03,18-24
+195,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Mixco,2025-03-03,2025-05-30,Asistente contable ASO,No,88,2025-03,18-24
+196,Mujer,19.0,Maya,No especificado,Diversificado completo,Estudiante,Sololá,Panajachel,2025-03-03,2025-06-30,Recepcionista,No,119,2025-03,18-24
+197,Mujer,19.0,Maya,No especificado,Diversificado completo,Estudiante,Sololá,Panajachel,2025-03-03,2025-06-30,Recepcionista,No,119,2025-03,18-24
+198,Mujer,20.0,Maya,No especificado,Diversificado completo,Estudiante,Sacatepéquez,Panajachel,2025-03-03,2025-06-30,Técnico Mantenimiento,No,119,2025-03,18-24
+199,Mujer,19.0,Maya,No especificado,Diversificado completo,Estudiante,Sololá,San Andres Semetabaj,2025-03-03,2025-06-30,Mesera,No,119,2025-03,18-24
+200,Mujer,23.0,Ladino,No especificado,Diversificado completo,Estudiante,Sololá,Solola,2025-03-03,2025-06-30,Cocinera,No,119,2025-03,18-24
+201,Hombre,21.0,Ladino,No especificado,Diversificado completo,Estudiante,Sololá,Panajachel,2025-03-03,2025-06-30,Auxiliar contabilidad,No,119,2025-03,18-24
+202,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Sololá,Panajachel,2025-03-03,2025-06-30,Mesero,No,119,2025-03,18-24
+203,Mujer,23.0,Ladino,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-03-03,2025-06-30,Cajero,No,119,2025-03,18-24
+204,Hombre,23.0,Ladino,No especificado,Diversificado completo,Estudiante,Sacatepéquez,Jocotenango,2025-03-03,2025-06-30,Cajero,No,119,2025-03,18-24
+205,Mujer,24.0,Maya,No especificado,Diversificado completo,Estudiante,Sacatepéquez,Sumpango,2025-03-03,2025-06-30,Auxiliar de cocina,No,119,2025-03,18-24
+206,Hombre,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Sacatepéquez,Antigua Guatemala,2025-03-03,2025-06-30,Auxiliar de cocina,No,119,2025-03,18-24
+207,Hombre,19.0,Maya,No especificado,Diversificado completo,Estudiante,Sacatepéquez,Santa catarina Barahona,2025-03-03,2025-06-30,Auxiliar de cocina,No,119,2025-03,18-24
+208,Hombre,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Sacatepéquez,Antigua Guatemala,2025-03-03,2025-06-30,Áreas publicas,No,119,2025-03,18-24
+209,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Sacatepéquez,Ciudad Vieja,2025-03-03,2025-06-30,Asistente de sistemas,No,119,2025-03,18-24
+210,Mujer,24.0,Maya,No especificado,Diversificado completo,Estudiante,Sacatepéquez,Santa María de Jesus,2025-03-03,2025-06-30,Auxiliar de cocina,No,119,2025-03,18-24
+211,Mujer,22.0,Maya,No especificado,Diversificado completo,Estudiante,Chimaltenango,San Pedro Yepocapa,2025-03-03,2025-06-30,Auxiliar de cocina,No,119,2025-03,18-24
+212,Hombre,21.0,Maya,No especificado,Diversificado completo,Estudiante,Sacatepéquez,Santa María De Jesús,2025-03-03,2025-06-30,Steward,No,119,2025-03,18-24
+213,Mujer,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Sacatepéquez,Pastores,2025-03-03,2025-06-30,Auxiliar de cocina,No,119,2025-03,18-24
+214,Mujer,23.0,Ladino,No especificado,Diversificado completo,Estudiante,Sacatepéquez,Antigua Guatemala,2025-03-03,2025-06-30,Mesera,No,119,2025-03,18-24
+215,Hombre,22.0,Ladino,No especificado,Diversificado completo,Estudiante,Sacatepéquez,Ciudad Vieja,2025-03-03,2025-06-30,Mesero,No,119,2025-03,18-24
+216,Hombre,21.0,Maya,No especificado,Diversificado completo,Estudiante,Sacatepéquez,San Antonio Aguas calientes,2025-03-03,2025-06-30,Mesero,No,119,2025-03,18-24
+217,Mujer,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Sacatepéquez,Antigua Guatemala,2025-03-03,2025-06-30,Mesera,No,119,2025-03,18-24
+218,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Sacatepéquez,Ciudad Vieja,2025-03-03,2025-06-30,Operario de mantenimiento,No,119,2025-03,18-24
+219,Hombre,22.0,Ladino,No especificado,Diversificado completo,Estudiante,Sacatepéquez,Jocotenango,2025-03-03,2025-06-30,Steward,No,119,2025-03,18-24
+220,Hombre,21.0,Maya,No especificado,Diversificado completo,Estudiante,San Marcos,Concepción Tutuapa,2025-03-03,2025-06-30,Auxiliar de cocina,No,119,2025-03,18-24
+221,Hombre,19.0,Maya,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-04-01,2025-07-31,Encargado de pasillo de tienda,Sí,121,2025-04,18-24
+222,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-04-01,2025-07-31,Encargado de pasillo de tienda,Sí,121,2025-04,18-24
+223,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-04-01,2025-07-31,Encargado de pasillo de tienda,Sí,121,2025-04,18-24
+224,Mujer,23.0,Maya,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-04-01,2025-07-31,Encargado de pasillo de tienda,Sí,121,2025-04,18-24
+225,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-04-01,2025-07-31,Asistente de mantenimiento ,No,121,2025-04,18-24
+226,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,San Miguel Petapa,2025-04-01,2025-07-31,Asistente de servicio al cliente ,Sí,121,2025-04,18-24
+227,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Santa Lucia Cotzumalguapa,2025-04-01,2025-07-31,Auxiliar de limpieza,No,121,2025-04,18-24
+228,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Santa Lucia Cotzumalguapa,2025-04-01,2025-07-31,Auxiliar de limpieza,No,121,2025-04,18-24
+229,Mujer,19.0,Mestizo,No especificado,Licenciatura completa,Estudiante,Escuintla,Santa Lucia Cotzumalguapa,2025-04-01,2025-07-31,Auxiliar de limpieza,Sí,121,2025-04,18-24
+230,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Suchitepéquez,Mazatenango,2025-04-01,2025-07-31,Receptor pagador,No,121,2025-04,18-24
+231,Mujer,20.0,Maya,No especificado,Diversificado completo,Estudiante,Totonicapán,Totonicapán,2025-04-01,2025-07-31,Receptor pagador,Sí,121,2025-04,18-24
+232,Mujer,20.0,Mestizo,No especificado,Básico completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-04-01,2025-07-31,Receptor pagador,No,121,2025-04,18-24
+233,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-04-01,2025-07-31,Receptor pagador,Sí,121,2025-04,18-24
+234,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Asistente de recursos humanos,Sí,121,2025-04,18-24
+235,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-04-30,Gestor de cobros,No,29,2025-04,18-24
+236,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Gestor de cobros,No,121,2025-04,18-24
+237,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Gestor de cobros,No,121,2025-04,18-24
+238,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Gestor de cobros,No,121,2025-04,18-24
+239,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Gestor de cobros,No,121,2025-04,18-24
+240,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Gestor de cobros,No,121,2025-04,18-24
+241,Mujer,60.0,Mestizo,No especificado,Diversificado completo,Estudiante,Izabal,Morales,2025-04-01,2025-05-15,Asistente de servicios bancarios,No,44,2025-04,30-64
+242,Mujer,19.0,Mestizo,No especificado,Básico completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Auxiliar general comodín,Sí,121,2025-04,18-24
+243,Mujer,21.0,Mestizo,No especificado,Básico completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Asistente de servicios bancarios,Sí,121,2025-04,18-24
+244,Mujer,18.0,Mestizo,No especificado,Básico completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Asistente de servicios bancarios,No,121,2025-04,18-24
+245,Mujer,21.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Mixco,2025-04-01,2025-07-31,Auxiliar contable,No,121,2025-04,18-24
+246,Hombre,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-04-30,Steward,No,29,2025-04,18-24
+247,Mujer,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Sacatepéquez,Antigua Guatemala,2025-04-01,2025-07-31,Mesera,No,121,2025-04,18-24
+248,Mujer,21.0,Ladino,No especificado,Diversificado completo,Estudiante,Sacatepéquez,Antigua Guatemala,2025-04-01,2025-07-31,Mesero,No,121,2025-04,18-24
+249,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Sacatepéquez,Antigua Guatemala,2025-04-01,2025-07-31,Mesero,No,121,2025-04,18-24
+250,Hombre,24.0,Ladino,No especificado,Diversificado completo,Estudiante,Sacatepéquez,Antigua Guatemala,2025-04-01,2025-07-31,Mesero,No,121,2025-04,18-24
+251,Mujer,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Ejecutivo de cobros,Sí,121,2025-04,18-24
+252,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Ejecutivo de cobros,Sí,121,2025-04,18-24
+253,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Ejecutivo de cobros,No,121,2025-04,18-24
+254,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Ejecutivo de cobros,No,121,2025-04,18-24
+255,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Ejecutivo de cobros,No,121,2025-04,18-24
+256,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Ejecutivo de cobros,No,121,2025-04,18-24
+257,Hombre,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Ejecutivo de cobros,No,121,2025-04,18-24
+258,Hombre,23.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Ejecutivo de cobros,Sí,121,2025-04,18-24
+259,Hombre,20.0,Ladino,No especificado,Primaria completa,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Ejecutivo de cobros,No,121,2025-04,18-24
+260,Mujer,19.0,Ladino,No especificado,Básico completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Ejecutivo de cobros,No,121,2025-04,18-24
+261,Hombre,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Ejecutivo de cobros,Sí,121,2025-04,18-24
+262,Mujer,24.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Asistente Comercial,Sí,121,2025-04,18-24
+263,Hombre,21.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Asistente Comercial,No,121,2025-04,18-24
+264,Hombre,20.0,Maya,No especificado,Diversificado completo,Estudiante,Totonicapán,Totonicapán,2025-04-01,2025-07-31,Porteros de Agencia,Sí,121,2025-04,18-24
+265,Hombre,18.0,Maya,No especificado,Básico completo,Estudiante,Sololá,Sololá,2025-04-01,2025-07-31,Porteros de Agencia,Sí,121,2025-04,18-24
+266,Hombre,23.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Ingeniero de soporte y asistencia técnica,Sí,121,2025-04,18-24
+267,Mujer,18.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-04-01,2025-07-31,auxiliar de bodega,No,121,2025-04,18-24
+268,Hombre,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-04-01,2025-07-31,Auxiliar de planilla,No,121,2025-04,18-24
+269,Mujer,19.0,Ladino,No especificado,Primaria completa,Estudiante,Santa Rosa,San Rafael Las Flores,2025-04-01,2025-07-31,Auxiliar de bodega,No,121,2025-04,18-24
+270,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-04-01,2025-07-31,auxiliar de contabilidad,No,121,2025-04,18-24
+271,Mujer,18.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-04-01,2025-07-31,auxiliar de contabilidad,No,121,2025-04,18-24
+272,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-04-01,2025-07-31,Auxiliar de bodega,No,121,2025-04,18-24
+273,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-04-01,2025-07-31,Logística Servicios varios,No,121,2025-04,18-24
+274,Hombre,22.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-04-01,2025-07-31,Logística Servicios varios,No,121,2025-04,18-24
+275,Hombre,23.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-04-01,2025-07-31,Logística Servicios varios,No,121,2025-04,18-24
+276,Hombre,22.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-04-01,2025-07-31,Logística Servicios varios,No,121,2025-04,18-24
+277,Hombre,18.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-04-01,2025-07-31,Logística Servicios varios,No,121,2025-04,18-24
+278,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-04-01,2025-05-11,Logística Servicios varios,No,40,2025-04,18-24
+279,Mujer,19.0,Mestizo,No especificado,Primaria completa,Estudiante,Santa Rosa,San Rafael Las Flores,2025-04-01,2025-07-31,Logística Servicios varios,Sí,121,2025-04,18-24
+280,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Mixco,2025-04-01,2025-07-31,Auxiliar de Producción,No,121,2025-04,18-24
+281,Mujer,20.0,Mestizo,No especificado,Primaria completa,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Referencista,No,121,2025-04,18-24
+282,Mujer,21.0,Mestizo,No especificado,Básico completo,Estudiante,Guatemala,Guatemala,2025-04-01,2025-07-31,Referencista,Sí,121,2025-04,18-24
+283,Hombre,24.0,Maya,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Cantel,2025-04-01,2025-07-31,Asesor de Créditos,No,121,2025-04,18-24
+284,Hombre,23.0,Maya,No especificado,Primaria completa,Estudiante,Quetzaltenango,Cantel,2025-04-01,2025-07-31,Asesor de Créditos,No,121,2025-04,18-24
+285,Hombre,20.0,Maya,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Cantel,2025-04-01,2025-05-05,Asesor de Créditos,No,34,2025-04,18-24
+286,Hombre,21.0,Maya,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Cantel,2025-04-01,2025-07-31,Asesor de Créditos,No,121,2025-04,18-24
+287,Hombre,19.0,Ladino,No especificado,Básico incompleto,Estudiante,Quetzaltenango,Coatepeque,2025-05-01,2025-08-31,Receptor pagador,No,122,2025-05,18-24
+288,Mujer,20.0,Mestizo,No especificado,Básico completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-05-01,2025-08-31,Receptor pagador,Sí,122,2025-05,18-24
+289,Hombre,20.0,Maya,No especificado,Básico completo,Estudiante,Quiché,San Antonio Ilotenango,2025-05-01,2025-08-31,Receptor pagador,Sí,122,2025-05,18-24
+290,Hombre,19.0,Maya,No especificado,Diversificado completo,Estudiante,Quiché,Nebaj,2025-05-01,2025-08-31,Asesor financiero,No,122,2025-05,18-24
+291,Hombre,19.0,Maya,No especificado,No especificado,Estudiante,Totonicapán,San Francisco El Alto,2025-05-01,2025-08-31,Asesor financiero,No,122,2025-05,18-24
+292,Hombre,20.0,Mestizo,No especificado,Primaria incompleta,Estudiante,Quetzaltenango,Quetzaltenango,2025-05-01,2025-08-31,Receptor pagador,Sí,122,2025-05,18-24
+293,Hombre,21.0,Maya,No especificado,Primaria completa,Estudiante,Sololá,Santa Lucía Utatlán,2025-05-01,2025-08-31,Asesor financiero,No,122,2025-05,18-24
+294,Hombre,19.0,Maya,No especificado,Diversificado completo,Estudiante,Totonicapán,San Francisco El Alto,2025-05-01,2025-08-31,Asesor financiero,No,122,2025-05,18-24
+295,Mujer,20.0,Mestizo,No especificado,Primaria incompleta,Estudiante,Guatemala,Mixco,2025-05-01,2025-08-31,Auxiliar de corte,No,122,2025-05,18-24
+296,Mujer,18.0,Mestizo,No especificado,Primaria completa,Estudiante,Guatemala,Mixco,2025-05-01,2025-08-31,Auxiliar de control de calidad,No,122,2025-05,18-24
+297,Mujer,19.0,Mestizo,No especificado,Primaria completa,Estudiante,Guatemala,Guatemala,2025-05-01,2025-08-14,Asistente de servicios bancarios,No,105,2025-05,18-24
+298,Mujer,19.0,Mestizo,No especificado,Primaria completa,Estudiante,Guatemala,Guatemala,2025-05-01,2025-08-31,Asistente de servicios bancarios,Sí,122,2025-05,18-24
+299,Mujer,19.0,Mestizo,No especificado,Básico completo,Estudiante,Guatemala,Guatemala,2025-05-01,2025-08-31,Receptor pagador,Sí,122,2025-05,18-24
+300,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-05-01,2025-08-31,Asistente de servicios bancarios,Sí,122,2025-05,18-24
+301,Hombre,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quiché,Ixcán,2025-05-01,2025-08-31,Asistente de gestiones crediticias,Sí,122,2025-05,18-24
+302,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Izabal,Morales,2025-05-01,2025-08-31,Asistente de servicios bancarios,Sí,122,2025-05,18-24
+303,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-05-01,2025-08-31,Auxiliar de administración de cartera,No,122,2025-05,18-24
+304,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-05-01,2025-07-24,Asistente de gestiones crediticias,No,84,2025-05,18-24
+305,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-05-01,2025-08-31,Asistente de gestiones crediticias,Sí,122,2025-05,18-24
+306,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,San José Pinula,2025-05-01,2025-08-31,Asistente de gestiones crediticias,No,122,2025-05,18-24
+307,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-05-01,2025-08-31,Receptor pagador,No,122,2025-05,18-24
+308,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Escuintla,2025-05-01,2025-08-31,Auxiliar de salud y seguridad ocupacional,Sí,122,2025-05,18-24
+309,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Escuintla,2025-05-01,2025-08-31,Auxiliar de limpieza,No,122,2025-05,18-24
+310,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Escuintla,2025-05-01,2025-08-31,Auxiliar de limpieza,No,122,2025-05,18-24
+311,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Petén,Flores,2025-05-01,2025-08-31,Mesera,No,122,2025-05,18-24
+312,Mujer,20.0,Xinka,No especificado,Diversificado completo,Estudiante,Jalapa,Jalapa,2025-05-01,2025-06-05,Dependiente de mostrador,No,35,2025-05,18-24
+313,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-05-01,2025-08-31,Comercial,No,122,2025-05,18-24
+314,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-05-01,2025-08-31,Marketing,No,122,2025-05,18-24
+315,Hombre,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-05-01,2025-08-31,Técnico / Vendedor,Sí,122,2025-05,18-24
+316,Hombre,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-05-01,2025-08-31,Ingeniero de Soporte e Implementación,Sí,122,2025-05,18-24
+317,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Petén,Poptún,2025-05-01,2025-08-31,Auxiliar de Tienda,No,122,2025-05,18-24
+318,Mujer,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Sololá,Sololá,2025-05-01,2025-08-31,Secretaria,Sí,122,2025-05,18-24
+319,Hombre,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-05-01,2025-06-30,Auxiliar de bodega,No,60,2025-05,18-24
+320,Mujer,19.0,Mestizo,No especificado,No especificado,Estudiante,Guatemala,Guatemala,2025-05-01,2025-08-31,Asesora de Ventas,Sí,122,2025-05,18-24
+321,Hombre,20.0,Maya,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-05-01,2025-08-31,Cajero/ Cocinero,Sí,122,2025-05,18-24
+322,Hombre,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-05-01,2025-08-31,Asistente Administrativo,Sí,122,2025-05,18-24
+323,Mujer,20.0,Maya,No especificado,Diversificado completo,Estudiante,Huehuetenango,Huehuetenango,2025-05-01,2025-08-31,Dependiente de Mostrador,Sí,122,2025-05,18-24
+324,Hombre,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Huehuetenango,Huehuetenango,2025-05-01,2025-07-10,Dependiente de Mostrador,No,70,2025-05,18-24
+325,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Petén,San Benito,2025-05-01,2025-08-31,Cajera,Sí,122,2025-05,18-24
+326,Hombre,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Petén,San Benito,2025-05-01,2025-08-31,Auxiliar de Bodega,Sí,122,2025-05,18-24
+327,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Petén,Santa Ana,2025-05-01,2025-07-27,Cajera,No,87,2025-05,18-24
+328,Mujer,19.0,Mestizo,No especificado,Primaria completa,Estudiante,Petén,Santa Ana,2025-05-01,2025-08-31,Cajera,Sí,122,2025-05,18-24
+329,Mujer,20.0,Mestizo,No especificado,Primaria completa,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Auxiliar de recursos humanos,Sí,120,2025-06,18-24
+330,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Auxiliar de recursos humanos,Sí,120,2025-06,18-24
+331,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Asistente calculista y presupuestador,Sí,120,2025-06,18-24
+332,Hombre,19.0,Ladino,No especificado,Primaria completa,Estudiante,Quetzaltenango,Quetzaltenango,2025-06-02,2025-09-30,Asistente de recursos humanos,Sí,120,2025-06,18-24
+333,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Santa Lucia Cotzumalguapa,2025-06-02,2025-06-16,Auxiliar de bodega,No,14,2025-06,18-24
+334,Hombre,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Escuintla,2025-06-02,2025-09-30,Auxiliar de soldadura,Sí,120,2025-06,18-24
+335,Mujer,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Santa Lucia Cotzumalguapa,2025-06-02,2025-06-16,Auxiliar de bodega,No,14,2025-06,18-24
+336,Mujer,21.0,Ladino,No especificado,Diversificado completo,Estudiante,Escuintla,Santa Lucia Cotzumalguapa,2025-06-02,2025-06-16,Auxiliar de limpieza,No,14,2025-06,18-24
+337,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Jalapa,Jalapa,2025-06-02,2025-09-30,Dependiente de mostrador,No,120,2025-06,18-24
+338,Hombre,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Trainee de Automatización de Procesos,Sí,120,2025-06,18-24
+339,Hombre,20.0,Mestizo,No especificado,Universitario en curso,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Trainee de Automatización de Procesos,Sí,120,2025-06,18-24
+340,Hombre,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Sololá,Santa Lucia Utatlán,2025-06-02,2025-09-30,Asesor de créditos,Sí,120,2025-06,18-24
+341,Hombre,20.0,Maya,No especificado,Licenciatura completa,Estudiante,Sololá,Santa Clara La Laguna,2025-06-02,2025-09-30,Asesor de créditos,Sí,120,2025-06,18-24
+342,Hombre,18.0,Maya,No especificado,Diversificado completo,Estudiante,Totonicapán,Momostenango,2025-06-02,2025-09-30,Asesor financiero,Sí,120,2025-06,18-24
+343,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Receptor pagador,Sí,120,2025-06,18-24
+344,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Alta Verapaz,Cobán,2025-06-02,2025-06-30,Receptor pagador,No,28,2025-06,18-24
+345,Mujer,20.0,Mestizo,No especificado,Diversificado incompleto,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Hostess,No,120,2025-06,18-24
+346,Hombre,20.0,Mestizo,No especificado,Universitario en curso,Estudiante,Chiquimula,Esquipulas,2025-06-02,2025-09-30,Receptor pagador,Sí,120,2025-06,18-24
+347,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Asistente de servicios bancarios,No,120,2025-06,18-24
+348,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Suchitepéquez,Mazatenango,2025-06-02,2025-09-30,Receptor pagador,Sí,120,2025-06,18-24
+349,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Asistente de servicios bancarios,No,120,2025-06,18-24
+350,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Asistente de servicios bancarios,Sí,120,2025-06,18-24
+351,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Asistente de gestiones crediticias,Sí,120,2025-06,18-24
+352,Mujer,19.0,Mestizo,No especificado,Básico completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Asistente de gestiones crediticias,No,120,2025-06,18-24
+353,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chiquimula,Jocotan,2025-06-02,2025-06-30,Asistente de gestiones crediticias,No,28,2025-06,18-24
+354,Hombre,20.0,Mestizo,No especificado,Diversificado incompleto,Estudiante,Izabal,Morales,2025-06-02,2025-09-30,Asistente de servicios bancarios,No,120,2025-06,18-24
+355,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Jutiapa,Jutiapa,2025-06-02,2025-09-30,Asistente de servicios bancarios,Sí,120,2025-06,18-24
+356,Hombre,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Suchitepéquez,San Antonio Suchitepéquez,2025-06-02,2025-09-30,Receptor pagador,Sí,120,2025-06,18-24
+357,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Asistente de gestiones crediticias,Sí,120,2025-06,18-24
+358,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-08-31,Gestor de cobros,No,90,2025-06,18-24
+359,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Gestor de cobros,No,120,2025-06,18-24
+360,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Gestor de cobros,No,120,2025-06,18-24
+361,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Gestor de cobros,No,120,2025-06,18-24
+362,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Especialista de Marca,Sí,120,2025-06,18-24
+363,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Asistente de Medios,Sí,120,2025-06,18-24
+364,Mujer,21.0,Ladino,No especificado,Diversificado completo,Estudiante,Totonicapán,Totonicapan,2025-06-02,2025-09-30,Receptora de agencia,Sí,120,2025-06,18-24
+365,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-06-02,2025-09-30,Bodeguero,No,120,2025-06,18-24
+366,Mujer,35.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-06-02,2025-09-30,Bodeguera,No,120,2025-06,30-64
+367,Mujer,22.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-06-02,2025-09-30,Bodeguera,No,120,2025-06,18-24
+368,Mujer,23.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-06-02,2025-09-30,Bodeguera,No,120,2025-06,18-24
+369,Mujer,21.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-06-02,2025-09-30,Auxiliar de contabilidad,No,120,2025-06,18-24
+370,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-06-02,2025-09-30,Auxiliar de contabilidad,No,120,2025-06,18-24
+371,Hombre,23.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-06-02,2025-09-30,Logística,No,120,2025-06,18-24
+372,Hombre,22.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-06-02,2025-09-30,Logística,No,120,2025-06,18-24
+373,Hombre,21.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-06-02,2025-09-30,Logística,No,120,2025-06,18-24
+374,Mujer,21.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-06-02,2025-09-30,Planilla,No,120,2025-06,18-24
+375,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Auxiliar empaque y suministro,No,120,2025-06,18-24
+376,Mujer,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Coatepeque,2025-06-02,2025-09-30,Auxiliar de enfermería,Sí,120,2025-06,18-24
+377,Mujer,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Asistente Contable Asociación,Sí,120,2025-06,18-24
+378,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Técnico,Sí,120,2025-06,18-24
+379,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Técnico,Sí,120,2025-06,18-24
+380,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Técnico,No,120,2025-06,18-24
+381,Hombre,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-08-31,Técnico,No,90,2025-06,18-24
+382,Hombre,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,El Progreso,Sanarate,2025-06-02,2025-09-30,Auxiliar operativo de mantenimiento para planta solar,Sí,120,2025-06,18-24
+383,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Auxiliar de Recursos Humanos,Sí,120,2025-06,18-24
+384,Mujer,25.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-07-31,Auxiliar de Reclutamiento,No,59,2025-06,25-29
+385,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Auxiliar de Reclutamiento,Sí,120,2025-06,18-24
+386,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Auxiliar de Contabilidad,Sí,120,2025-06,18-24
+387,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Auxiliar de Contabilidad,Sí,120,2025-06,18-24
+388,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Mantenimiento,Sí,120,2025-06,18-24
+389,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Huehuetenango,Huehuetenango,2025-06-02,2025-09-30,Dependiente de Mostrador,Sí,120,2025-06,18-24
+390,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Petén,San Benito,2025-06-02,2025-09-30,Cajera,Sí,120,2025-06,18-24
+391,Hombre,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Ayudante de Cocina,Sí,120,2025-06,18-24
+392,Mujer,23.0,Mestizo,No especificado,Básico completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Atención al Cliente,Sí,120,2025-06,18-24
+393,Mujer,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Atención al Cliente,No,120,2025-06,18-24
+394,Hombre,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Escuintla,2025-06-02,2025-09-30,Asistente administrativo,No,120,2025-06,18-24
+395,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-06-02,2025-09-30,Auxiliar de Barismo y Cafetería,No,120,2025-06,18-24
+396,Hombre,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Dibujante,Sí,122,2025-07,18-24
+397,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,La Esperanza,2025-07-01,2025-10-31,Receptor pagador,Sí,122,2025-07,18-24
+398,Mujer,22.0,Maya,No especificado,Diversificado completo,Estudiante,Totonicapán,Totonicapán,2025-07-01,2025-10-31,Receptor pagador,Sí,122,2025-07,18-24
+399,Hombre,22.0,Ladino,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-07-01,2025-10-31,Receptor pagador,No,122,2025-07,18-24
+400,Hombre,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-07-01,2025-10-31,Archivo y digitalización,No,122,2025-07,18-24
+401,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-07-01,2025-10-31,Archivo y digitalización,Sí,122,2025-07,18-24
+402,Hombre,22.0,Ladino,No especificado,Básico completo,Estudiante,Totonicapán,Totonicapán,2025-07-01,2025-10-31,Receptor pagador,No,122,2025-07,18-24
+403,Mujer,21.0,Ladino,No especificado,Básico completo,Estudiante,Quiché,Santa Cruz del Quiché,2025-07-01,2025-10-31,Archivo y digitalización,Sí,122,2025-07,18-24
+404,Hombre,18.0,Maya,No especificado,Básico completo,Estudiante,Totonicapán,San Francisco El Alto,2025-07-01,2025-10-31,Asesor finaniero,Sí,122,2025-07,18-24
+405,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-07-01,2025-10-31,Archivo y digitalización,Sí,122,2025-07,18-24
+406,Mujer,21.0,Maya,No especificado,Diversificado completo,Estudiante,Totonicapán,Totonicapán,2025-07-01,2025-10-31,Receptor pagador,No,122,2025-07,18-24
+407,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-07-01,2025-10-31,Archivo y digitalización,Sí,122,2025-07,18-24
+408,Mujer,20.0,Maya,No especificado,Diversificado completo,Estudiante,Totonicapán,Momostenango,2025-07-01,2025-10-31,Archivo y digitalización,No,122,2025-07,18-24
+409,Mujer,18.0,Maya,No especificado,Diversificado completo,Estudiante,Totonicapán,Totonicapán,2025-07-01,2025-10-31,Archivo y digitalización,No,122,2025-07,18-24
+410,Mujer,23.0,Maya,No especificado,Diversificado completo,Estudiante,Quiché,Santa Cruz del Quiché,2025-07-01,2025-10-31,Receptor pagador,Sí,122,2025-07,18-24
+411,Hombre,22.0,Maya,No especificado,Diversificado completo,Estudiante,Totonicapán,Totonicapán,2025-07-01,2025-10-31,Receptor pagador,No,122,2025-07,18-24
+412,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Suchitepéquez,San Antonio Suchitepéquez,2025-07-01,2025-10-31,Auxiliar de bodega,No,122,2025-07,18-24
+413,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Asistente de servicios bancarios,Sí,122,2025-07,18-24
+414,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Receptor pagador,Sí,122,2025-07,18-24
+415,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Petén,Petén,2025-07-01,2025-10-31,Asistente de gestiones crediticias,No,122,2025-07,18-24
+416,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-07-01,2025-10-31,Asistente de gestiones crediticias,Sí,122,2025-07,18-24
+417,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Asistente de gestiones crediticias,Sí,122,2025-07,18-24
+418,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Asistente de gestiones crediticias,Sí,122,2025-07,18-24
+419,Mujer,25.0,Mestizo,No especificado,Primaria completa,Estudiante,Jutiapa,Asunción Mita,2025-07-01,2025-10-31,Receptor pagador,No,122,2025-07,25-29
+420,Hombre,23.0,Ladino,No especificado,Básico completo,Estudiante,Alta Verapaz,Cobán,2025-07-01,2025-10-31,Receptor pagador,Sí,122,2025-07,18-24
+421,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quiché,Joyabaj,2025-07-01,2025-10-31,Asistente de gestiones crediticias,Sí,122,2025-07,18-24
+422,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Jalapa,Jalapa,2025-07-01,2025-10-31,Dependiente de mostrador,Sí,122,2025-07,18-24
+423,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Gestor de cobros,Sí,122,2025-07,18-24
+424,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Gestor de cobros,Sí,122,2025-07,18-24
+425,Hombre,19.0,Mestizo,No especificado,Básico completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Gestor de cobros,Sí,122,2025-07,18-24
+426,Hombre,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Gestor de cobros,Sí,122,2025-07,18-24
+427,Hombre,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-07-15,Gestor de cobros,Sí,14,2025-07,18-24
+428,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Gestor de cobros,Sí,122,2025-07,18-24
+429,Mujer,24.0,Mestizo,No especificado,Primaria completa,Estudiante,Quetzaltenango,Quetzaltenango,2025-07-01,2025-10-31,Operaria agroindustrial,Sí,122,2025-07,18-24
+430,Hombre,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-07-01,2025-10-31,Asistente de ventas,Sí,122,2025-07,18-24
+431,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-07-01,2025-10-31,Operaria agroindustrial,No,122,2025-07,18-24
+432,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-07-01,2025-10-31,Asistente administrativa,Sí,122,2025-07,18-24
+433,Hombre,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Asistente de ventas,Sí,122,2025-07,18-24
+434,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Palin,2025-07-01,2025-10-31,Auxiliar Administrativo,Sí,122,2025-07,18-24
+435,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Escuitla,2025-07-01,2025-10-31,Soldadora Industrial,Sí,122,2025-07,18-24
+436,Hombre,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Escuitla,2025-07-01,2025-10-31,Auxiliar de planificación,Sí,122,2025-07,18-24
+437,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Masagua,2025-07-01,2025-10-31,Auxiliar de limpieza,Sí,122,2025-07,18-24
+438,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Palin,2025-07-01,2025-10-31,Auxiliar de bodega,Sí,122,2025-07,18-24
+439,Mujer,18.0,Mestizo,No especificado,Primaria completa,Estudiante,Escuintla,Santa Lucia Cotzumalguapa,2025-07-01,2025-10-31,Auxiliar de bodega,Sí,122,2025-07,18-24
+440,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Asistente de operaciones,Sí,122,2025-07,18-24
+441,Hombre,21.0,Mestizo,No especificado,Primaria completa,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Mesero y bartender,Sí,122,2025-07,18-24
+442,Mujer,20.0,Mestizo,No especificado,Básico completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Asesor de Ventas,Sí,122,2025-07,18-24
+443,Hombre,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Asesor de Ventas,Sí,122,2025-07,18-24
+444,Hombre,19.0,Mestizo,No especificado,Primaria completa,Estudiante,Guatemala,"Mixco, Guatemala",2025-07-01,2025-08-25,Asesor de Ventas,No,55,2025-07,18-24
+445,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Santa Rosa,Pueblo Nuevo Viñas,2025-07-01,2025-09-16,Asesor de Ventas,No,77,2025-07,18-24
+446,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Mixco,2025-07-01,2025-10-31,Asesor de Ventas,Sí,122,2025-07,18-24
+447,Mujer,21.0,Mestizo,No especificado,Básico incompleto,Estudiante,Guatemala,Mixco,2025-07-01,2025-10-31,Asesor de Ventas,Sí,122,2025-07,18-24
+448,Mujer,20.0,Mestizo,No especificado,Básico completo,Estudiante,Alta Verapaz,Cobán,2025-07-01,2025-10-31,Asesor de Ventas,Sí,122,2025-07,18-24
+449,Mujer,22.0,Mestizo,No especificado,Básico completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Asesor de Ventas,Sí,122,2025-07,18-24
+450,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Villa nueva,2025-07-01,2025-10-31,Asesor de Ventas,Sí,122,2025-07,18-24
+451,Hombre,18.0,Mestizo,No especificado,Primaria incompleta,Estudiante,Guatemala,Cuidad de Guatemala,2025-07-01,2025-10-31,Asesor de Ventas,Sí,122,2025-07,18-24
+452,Hombre,20.0,Mestizo,No especificado,Primaria incompleta,Estudiante,Guatemala,Mixco,2025-07-01,2025-10-31,Asesor de Ventas,Sí,122,2025-07,18-24
+453,Mujer,18.0,Mestizo,No especificado,Primaria completa,Estudiante,Santa Rosa,Barberena,2025-07-01,2025-10-31,Cajas,Sí,122,2025-07,18-24
+454,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Mixco,2025-07-01,2025-10-31,Asesor de Ventas,Sí,122,2025-07,18-24
+455,Hombre,22.0,Mestizo,No especificado,Primaria incompleta,Estudiante,Guatemala,Mixco,2025-07-01,2025-10-31,Asesor de Ventas,Sí,122,2025-07,18-24
+456,Mujer,18.0,Mestizo,No especificado,Primaria completa,Estudiante,Sacatepéquez,Santiago,2025-07-01,2025-10-31,Asesor de Ventas,Sí,122,2025-07,18-24
+457,Hombre,23.0,Mestizo,No especificado,Primaria completa,Estudiante,Guatemala,Chinautla,2025-07-01,2025-10-31,Auxiliar de Bodega,Sí,122,2025-07,18-24
+458,Mujer,22.0,Mestizo,No especificado,Primaria completa,Estudiante,Guatemala,Mixco,2025-07-01,2025-10-31,Asesor de Ventas,Sí,122,2025-07,18-24
+459,Hombre,21.0,Mestizo,No especificado,Básico completo,Estudiante,Alta Verapaz,COBAN A.V.,2025-07-01,2025-10-31,Asesor de Ventas,Sí,122,2025-07,18-24
+460,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-07-01,2025-10-31,Asesor de Ventas,Sí,122,2025-07,18-24
+461,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-07-01,2025-10-31,Asesor de Ventas,Sí,122,2025-07,18-24
+462,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Asesor de Ventas,Sí,122,2025-07,18-24
+463,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Asesor de Ventas,Sí,122,2025-07,18-24
+464,Hombre,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Villa Nueva,2025-07-01,2025-10-31,Asesor de Ventas,Sí,122,2025-07,18-24
+465,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Sacatepéquez,San Bartolomé Milpas Altas.,2025-07-01,2025-10-31,Asesor de Ventas,Sí,122,2025-07,18-24
+466,Hombre,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Amatitlan,2025-07-01,2025-10-31,Auxiliares de Bodega,No,122,2025-07,18-24
+467,Hombre,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Amatitlan,2025-07-01,2025-10-31,Auxiliares de Bodega,No,122,2025-07,18-24
+468,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Petén,Poptún,2025-07-01,2025-07-30,Bodeguero,No,29,2025-07,18-24
+469,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Petén,Poptún,2025-07-01,2025-07-16,Encargado de Tienda,No,15,2025-07,18-24
+470,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Petén,Poptún,2025-07-01,2025-10-31,Coordinadora de Mercadeo y Publicidad,No,122,2025-07,18-24
+471,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,El Progreso,Morazan,2025-07-01,2025-10-31,Asesores de venta,Sí,122,2025-07,18-24
+472,Hombre,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,El Progreso,Morazán,2025-07-01,2025-10-31,Asesores de venta,Sí,122,2025-07,18-24
+473,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,El Progreso,Guastatoya,2025-07-01,2025-10-31,Asesores de venta,Sí,122,2025-07,18-24
+474,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,El Progreso,Guastatoya,2025-07-01,2025-10-31,Asesores de venta,Sí,122,2025-07,18-24
+475,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-03,Asistencia de gerencia,No,94,2025-07,18-24
+476,Mujer,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Coatepeque,2025-07-01,2025-10-31,Recepción y Caja,No,122,2025-07,18-24
+477,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,"Colomba, C.C.",2025-07-01,2025-10-31,Recepción,Sí,122,2025-07,18-24
+478,Hombre,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Retalhuleu,Retalhuleu,2025-07-01,2025-08-18,Vendedor,No,48,2025-07,18-24
+479,Mujer,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Auxiliar contable,No,122,2025-07,18-24
+480,Mujer,20.0,Maya,No especificado,No especificado,Estudiante,Quetzaltenango,Quetzaltenango,2025-07-01,2025-10-31,Auxiliar de Enfermería,Sí,122,2025-07,18-24
+481,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Mixco,2025-07-01,2025-10-31,Vendedora,Sí,122,2025-07,18-24
+482,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Mixco,2025-07-01,2025-10-31,Vendedora,Sí,122,2025-07,18-24
+483,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Zacapa,Teculutan,2025-07-01,2025-09-24,Vendedora,No,85,2025-07,18-24
+484,Hombre,22.0,Maya,No especificado,Diversificado completo,Estudiante,Alta Verapaz,Panzós,2025-07-01,2025-10-31,Facilitador de Créditos y Educación,Sí,122,2025-07,18-24
+485,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Mixco,2025-07-01,2025-10-31,Asistente de Mercadeo y Administración,Sí,122,2025-07,18-24
+486,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Dibujante Técnico para Planificación Arquitectónica,Sí,122,2025-07,18-24
+487,Hombre,20.0,Maya,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Cantel,2025-07-01,2025-10-04,Asesor de Créditos,No,95,2025-07,18-24
+488,Hombre,19.0,Mestizo,No especificado,Primaria completa,Estudiante,Quetzaltenango,Cantel,2025-07-01,2025-10-31,Asesor de Créditos,No,122,2025-07,18-24
+489,Hombre,21.0,Mestizo,No especificado,Primaria completa,Estudiante,Quetzaltenango,Cantel,2025-07-01,2025-10-31,Asesor de Créditos,No,122,2025-07,18-24
+490,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-09-23,Agente de Soporte en Redes,No,84,2025-07,18-24
+491,Hombre,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-09-26,Agente de Soporte en Redes,No,87,2025-07,18-24
+492,Hombre,18.0,Mestizo,No especificado,Primaria completa,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Agente de Soporte en Redes,No,122,2025-07,18-24
+493,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-09-23,Agente de Soporte en Redes,No,84,2025-07,18-24
+494,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-07-01,2025-10-31,Agente de Soporte en Redes,No,122,2025-07,18-24
+495,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Mixco,2025-07-01,2025-10-31,Agente de servicio al cliente,Sí,122,2025-07,18-24
+496,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Mixco,2025-07-01,2025-08-25,Agente de servicio al cliente,No,55,2025-07,18-24
+497,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Mixco,2025-07-01,2025-08-07,Agente de servicio al cliente,No,37,2025-07,18-24
+498,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Mixco,2025-07-01,2025-08-01,Agente de servicio al cliente,No,31,2025-07,18-24
+499,Mujer,20.0,Mestizo,No especificado,Universitario en curso,Estudiante,Guatemala,Mixco,2025-07-01,2025-08-07,Agente de servicio al cliente,No,37,2025-07,18-24
+500,Mujer,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-09-13,Residente Jr.,No,43,2025-08,18-24
+501,Hombre,23.0,Mestizo,No especificado,Licenciatura completa,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Coordinador de promoción y comercialización,Sí,121,2025-08,18-24
+502,Mujer,19.0,Maya,No especificado,Diversificado completo,Estudiante,Quiché,Chichicastenango,2025-08-01,2025-11-30,Encargada de archivo y digitalización,No,121,2025-08,18-24
+503,Mujer,18.0,Maya,No especificado,No especificado,Estudiante,Quiché,Chichicastenango,2025-08-01,2025-11-30,Encargada de archivo y digitalización,Sí,121,2025-08,18-24
+504,Mujer,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Suchitepéquez,Santo Domingo,2025-08-01,2025-11-30,Asesor financiero,Sí,121,2025-08,18-24
+505,Hombre,19.0,Mestizo,No especificado,Diversificado incompleto,Estudiante,Quetzaltenango,Sibilia,2025-08-01,2025-11-30,Receptor pagador,Sí,121,2025-08,18-24
+506,Mujer,19.0,Maya,No especificado,Universitario en curso,Estudiante,Retalhuleu,Retalhuleu,2025-08-01,2025-11-30,Receptor pagador,No,121,2025-08,18-24
+507,Mujer,20.0,Maya,No especificado,Diversificado completo,Estudiante,Totonicapán,San Andres Xecul,2025-08-01,2025-11-30,Encargada de archivo y digitalización,Sí,121,2025-08,18-24
+508,Mujer,21.0,Maya,No especificado,Diversificado completo,Estudiante,Totonicapán,San Francisco El Alto,2025-08-01,2025-11-30,Receptor pagador,No,121,2025-08,18-24
+509,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Totonicapán,Totonicapan,2025-08-01,2025-11-30,Receptor pagador,Sí,121,2025-08,18-24
+510,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Retalhuleu,San Felipe,2025-08-01,2025-11-30,Encargada de archivo y digitalización,No,121,2025-08,18-24
+511,Hombre,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Totonicapán,Momostenango,2025-08-01,2025-11-30,Encargada de archivo y digitalización,Sí,121,2025-08,18-24
+512,Mujer,21.0,Mestizo,No especificado,Básico completo,Estudiante,Retalhuleu,Retalhuleu,2025-08-01,2025-11-30,Receptor pagador,Sí,121,2025-08,18-24
+513,Hombre,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quiché,Santa Cruz Del Quiché,2025-08-01,2025-10-03,Auxiliar operativo rotativo,No,63,2025-08,18-24
+514,Mujer,20.0,Mestizo,No especificado,Diversificado incompleto,Estudiante,Quiché,Santa Cruz Del Quiché,2025-08-01,2025-11-30,Auxiliar operativo rotativo,No,121,2025-08,18-24
+515,Hombre,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,San Andrés Itzapa,2025-08-01,2025-11-30,Receptor pagador,Sí,121,2025-08,18-24
+516,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-08-01,2025-11-30,Auxiliar operativo rotativo,Sí,121,2025-08,18-24
+517,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-08-01,2025-11-30,Auxiliar operativo rotativo,Sí,121,2025-08,18-24
+518,Mujer,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,San Andrés Itzapa,2025-08-01,2025-11-30,Auxiliar operativo rotativo,Sí,121,2025-08,18-24
+519,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Mixco,2025-08-01,2025-11-30,Auxiliar de control de calidad,No,121,2025-08,18-24
+520,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Jalapa,Jalapa,2025-08-01,2025-09-10,Dependiente de mostrador,No,40,2025-08,18-24
+521,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Jalapa,Jalapa,2025-08-01,2025-11-30,Dependiente de mostrador,No,121,2025-08,18-24
+522,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-08-01,2025-11-30,Encargado de pasillo de tienda,Sí,121,2025-08,18-24
+523,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-08-01,2025-11-30,Encargado de pasillo de tienda,Sí,121,2025-08,18-24
+524,Hombre,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-08-01,2025-11-30,Encargado de pasillo de tienda,No,121,2025-08,18-24
+525,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-08-01,2025-09-03,Encargado de pasillo de tienda,No,33,2025-08,18-24
+526,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-08-01,2025-11-30,Encargado de pasillo de tienda,Sí,121,2025-08,18-24
+527,Hombre,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Chimaltenango,2025-08-01,2025-08-31,Encargado de pasillo de tienda,No,30,2025-08,18-24
+528,Hombre,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Auxiliar de Recursos Humanos,Sí,121,2025-08,18-24
+529,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Auxiliar de Recursos Humanos,Sí,121,2025-08,18-24
+530,Hombre,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Conserje,Sí,121,2025-08,18-24
+531,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-10-15,Conserje,No,75,2025-08,18-24
+532,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Bell boy,No,121,2025-08,18-24
+533,Mujer,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Gestor de cobros,Sí,121,2025-08,18-24
+534,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Gestor de cobros,No,121,2025-08,18-24
+535,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-08-18,Gestor de cobros,No,17,2025-08,18-24
+536,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Gestor de cobros,Sí,121,2025-08,18-24
+537,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-09-22,Gestor de cobros,No,52,2025-08,18-24
+538,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Gestor de cobros,Sí,121,2025-08,18-24
+539,Hombre,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-08-18,Gestor de cobros,No,17,2025-08,18-24
+540,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Gestor de cobros,Sí,121,2025-08,18-24
+541,Hombre,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-08-15,Gestor de cobros,No,14,2025-08,18-24
+542,Hombre,25.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Gestor de cobros,No,121,2025-08,25-29
+543,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Gestor de cobros,Sí,121,2025-08,18-24
+544,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Gestor de cobros,Sí,121,2025-08,18-24
+545,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Gestor de cobros,Sí,121,2025-08,18-24
+546,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Huehuetenango,Soloma,2025-08-01,2025-11-30,Receptor pagador,Sí,121,2025-08,18-24
+547,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quiché,Joyabaj,2025-08-01,2025-11-30,Asistente de gestiones crediticias,Sí,121,2025-08,18-24
+548,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Izabal,Puerto Barrios,2025-08-01,2025-08-29,Asistente de gestiones crediticias,No,28,2025-08,18-24
+549,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,San Miguel Petapa,2025-08-01,2025-11-30,Receptor pagador,Sí,121,2025-08,18-24
+550,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Villa Nueva,2025-08-01,2025-11-30,Receptor pagador,No,121,2025-08,18-24
+551,Hombre,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-08-01,2025-11-30,Receptor pagador,Sí,121,2025-08,18-24
+552,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quiché,Joyabaj,2025-08-01,2025-11-30,Receptor pagador,No,121,2025-08,18-24
+553,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Puerto San José,2025-08-01,2025-11-30,Asistente de gestiones crediticias,No,121,2025-08,18-24
+554,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Receptor pagador,Sí,121,2025-08,18-24
+555,Hombre,21.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Santa Catarina Pinula,2025-08-01,2025-11-30,Aprendiz de técnico en aire comprimido,Sí,121,2025-08,18-24
+556,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Aprendiz de técnico en aire comprimido,Sí,121,2025-08,18-24
+557,Hombre,21.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Aprendiz de técnico en aire comprimido,Sí,121,2025-08,18-24
+558,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Mixco,2025-08-01,2025-11-30,Aprendiz de técnico en aire comprimido,Sí,121,2025-08,18-24
+559,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Villa Nueva,2025-08-01,2025-11-30,Aprendiz de técnico en aire comprimido,Sí,121,2025-08,18-24
+560,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,San Miguel Petapa,2025-08-01,2025-11-30,Aprendiz de técnico en aire comprimido,Sí,121,2025-08,18-24
+561,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,San Pedro Sacatepéquez,2025-08-01,2025-11-30,Aprendiz de técnico en aire comprimido,Sí,121,2025-08,18-24
+562,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Mixco,2025-08-01,2025-11-30,Aprendiz de técnico en aire comprimido,Sí,121,2025-08,18-24
+563,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Santa Catarina Pinula,2025-08-01,2025-11-30,Aprendiz de técnico en aire comprimido,Sí,121,2025-08,18-24
+564,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Ciudad de Guatemala,2025-08-01,2025-11-30,Aprendiz de técnico en aire comprimido,Sí,121,2025-08,18-24
+565,Mujer,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Aprendiz de técnico en aire comprimido,Sí,121,2025-08,18-24
+566,Hombre,20.0,Maya,No especificado,Diversificado completo,Estudiante,Guatemala,Mixco,2025-08-01,2025-11-30,Aprendiz de técnico en aire comprimido,Sí,121,2025-08,18-24
+567,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Aprendiz de técnico en aire comprimido,Sí,121,2025-08,18-24
+568,Hombre,20.0,Ladino,No especificado,Diversificado completo,Estudiante,El Progreso,San Antonio La Paz,2025-08-01,2025-11-30,Ayudante,Sí,121,2025-08,18-24
+569,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,El Progreso,Sanarate,2025-08-01,2025-11-30,Ayudante,No,121,2025-08,18-24
+570,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,El Progreso,Sanarate,2025-08-01,2025-09-22,Soldador,No,52,2025-08,18-24
+571,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,El Progreso,Sanarate,2025-08-01,2025-11-30,Ayudante,No,121,2025-08,18-24
+572,Hombre,23.0,Ladino,No especificado,Diversificado completo,Estudiante,El Progreso,Sanarate,2025-08-01,2025-11-30,Mecánico,No,121,2025-08,18-24
+573,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,El Progreso,Santonio la pas,2025-08-01,2025-11-30,Ayudante,No,121,2025-08,18-24
+574,Hombre,24.0,Ladino,No especificado,Diversificado completo,Estudiante,El Progreso,San Antonio la paz,2025-08-01,2025-11-30,Ayudante,Sí,121,2025-08,18-24
+575,Hombre,24.0,Ladino,No especificado,Diversificado completo,Estudiante,El Progreso,Sanarate,2025-08-01,2025-11-30,Ayudante,No,121,2025-08,18-24
+576,Mujer,20.0,Ladino,No especificado,Diversificado completo,Estudiante,El Progreso,Sanarate,2025-08-01,2025-11-30,Secretaria,No,121,2025-08,18-24
+577,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,El Progreso,San Antonio la paz,2025-08-01,2025-11-30,Ayudante,No,121,2025-08,18-24
+578,Hombre,20.0,Ladino,No especificado,Diversificado completo,Estudiante,El Progreso,Sanarate,2025-08-01,2025-11-30,Electricista,No,121,2025-08,18-24
+579,Hombre,23.0,Ladino,No especificado,Diversificado completo,Estudiante,El Progreso,Sanarate,2025-08-01,2025-11-30,Ayudante,No,121,2025-08,18-24
+580,Hombre,22.0,Maya,No especificado,Diversificado completo,Estudiante,Guatemala,San Juan Sacatepéquez,2025-08-01,2025-11-30,Soldador,No,121,2025-08,18-24
+581,Hombre,20.0,Maya,No especificado,Diversificado completo,Estudiante,Guatemala,San Juan Sacatepéquez,2025-08-01,2025-11-30,Mécanico,No,121,2025-08,18-24
+582,Hombre,21.0,Maya,No especificado,Diversificado completo,Estudiante,Guatemala,San Juan Sacatepéquez,2025-08-01,2025-11-30,Mécanico,No,121,2025-08,18-24
+583,Hombre,18.0,Maya,No especificado,Diversificado completo,Estudiante,Guatemala,San Juan Sacatepéquez,2025-08-01,2025-11-30,Ayudante,No,121,2025-08,18-24
+584,Hombre,19.0,Ladino,No especificado,Diversificado completo,Estudiante,El Progreso,Sanarate,2025-08-01,2025-08-25,Electricista,No,24,2025-08,18-24
+585,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Secretaria,No,121,2025-08,18-24
+586,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-01,2025-11-30,Planilla,No,121,2025-08,18-24
+587,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-01,2025-11-30,Planilla,No,121,2025-08,18-24
+588,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-01,2025-11-30,Bodega,No,121,2025-08,18-24
+589,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-01,2025-11-30,Auxiliar de Contabilidad,No,121,2025-08,18-24
+590,Hombre,15.0,Ladino,No especificado,Primaria completa,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-01,2025-11-30,Logística,No,121,2025-08,15-17
+591,Hombre,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-01,2025-11-30,Logística,No,121,2025-08,18-24
+592,Mujer,18.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-01,2025-11-30,Bodega,No,121,2025-08,18-24
+593,Mujer,18.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-01,2025-11-30,Planilla,No,121,2025-08,18-24
+594,Mujer,23.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-01,2025-11-30,Auxiliar de Contabilidad,No,121,2025-08,18-24
+595,Mujer,23.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-01,2025-11-30,Bodega,No,121,2025-08,18-24
+596,Mujer,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-01,2025-11-30,Auxiliar de Contabilidad,No,121,2025-08,18-24
+597,Hombre,,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-01,2025-11-30,Logística,No,121,2025-08,
+598,Hombre,23.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-01,2025-11-30,Logística,No,121,2025-08,18-24
+599,Mujer,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-01,2025-11-30,Bodega,No,121,2025-08,18-24
+600,Mujer,23.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-01,2025-11-30,Bodega,No,121,2025-08,18-24
+601,Mujer,25.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-01,2025-11-30,Limpieza,No,121,2025-08,25-29
+602,Mujer,23.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-01,2025-11-30,Limpieza,No,121,2025-08,18-24
+603,Hombre,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-01,2025-11-30,Logística,No,121,2025-08,18-24
+604,Hombre,25.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-01,2025-11-30,Logística,No,121,2025-08,25-29
+605,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-01,2025-11-30,Limpieza,No,121,2025-08,18-24
+606,Mujer,20.0,Maya,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-08-01,2025-11-30,Asesor de ventas,Sí,121,2025-08,18-24
+607,Mujer,18.0,Maya,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-08-01,2025-11-30,Asesor de ventas,Sí,121,2025-08,18-24
+608,Mujer,18.0,Maya,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-08-01,2025-11-30,Asesor de ventas,Sí,121,2025-08,18-24
+609,Hombre,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Auxiliar de recursos humanos,No,121,2025-08,18-24
+610,Mujer,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,San Miguel Petapa,2025-08-01,2025-08-31,Auxiliar Administrativa,No,30,2025-08,18-24
+611,Mujer,21.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-08-31,Reclutador,No,30,2025-08,18-24
+612,Mujer,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Villa Nueva,2025-08-01,2025-11-30,Contador auxiliar,Sí,121,2025-08,18-24
+613,Mujer,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Fraijanes,2025-08-01,2025-11-30,Contador auxiliar,Sí,121,2025-08,18-24
+614,Hombre,21.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Mixco,2025-08-01,2025-09-15,Steward,No,45,2025-08,18-24
+615,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Chiquimula,Chiquimula,2025-08-01,2025-10-08,Community Manager,No,68,2025-08,18-24
+616,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-10-08,Asistente del Departamento Creativo,No,68,2025-08,18-24
+617,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Telemercaderista,Sí,121,2025-08,18-24
+618,Hombre,25.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Ayudante de Bodega,Sí,121,2025-08,25-29
+619,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Suchitepéquez,Mazatenango,2025-08-01,2025-11-30,Dependiente de Ventas,No,121,2025-08,18-24
+620,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Secretaria Recepcionista,Sí,121,2025-08,18-24
+621,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Escuintla,2025-08-01,2025-11-30,Asistente Administrativo,No,121,2025-08,18-24
+622,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Escuintla,2025-08-01,2025-11-30,Asistente Administrativo,No,121,2025-08,18-24
+623,Mujer,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Jalapa,Jalapa,2025-08-01,2025-11-30,Aprendiz de estilista,No,121,2025-08,18-24
+624,Hombre,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Jalapa,Jalapa,2025-08-01,2025-11-30,Aprendiz de barbero,No,121,2025-08,18-24
+625,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Receptor pagador,Sí,121,2025-08,18-24
+626,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Receptor pagador,Sí,121,2025-08,18-24
+627,Hombre,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Receptor pagador,Sí,121,2025-08,18-24
+628,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Receptor pagador,Sí,121,2025-08,18-24
+629,Hombre,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Receptor pagador,Sí,121,2025-08,18-24
+630,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Receptor pagador,No,121,2025-08,18-24
+631,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Receptor pagador,Sí,121,2025-08,18-24
+632,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Gestor de negocios,Sí,121,2025-08,18-24
+633,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Anfitrión,Sí,121,2025-08,18-24
+634,Hombre,23.0,Maya,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Cantel,2025-08-01,2025-11-30,Asesor de Créditos,No,121,2025-08,18-24
+635,Hombre,19.0,Maya,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Cantel,2025-08-01,2025-11-30,Asesor de Créditos,Sí,121,2025-08,18-24
+636,Hombre,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Cantel,2025-08-01,2025-11-30,Asesor de Créditos,Sí,121,2025-08,18-24
+637,Hombre,21.0,Maya,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Cantel,2025-08-01,2025-11-30,Asesor de Créditos,Sí,121,2025-08,18-24
+638,Hombre,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Cantel,2025-08-01,2025-11-30,Asesor de Créditos,Sí,121,2025-08,18-24
+639,Hombre,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-01,2025-11-30,Community Manager,Sí,121,2025-08,18-24
+640,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Mixco,2025-08-01,2025-09-22,Agente de servicio al cliente,No,52,2025-08,18-24
+641,Hombre,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-14,2025-12-13,Receptor Pagador,Sí,121,2025-08,18-24
+642,Hombre,23.0,Maya,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-08-14,2025-10-23,Receptor Pagador,No,70,2025-08,18-24
+643,Hombre,19.0,Maya,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-08-14,2025-12-13,"
+Asesor Financiero",Sí,121,2025-08,18-24
+644,Hombre,20.0,Maya,No especificado,Diversificado completo,Estudiante,Sololá,Solola,2025-08-14,2025-12-13,"
+Encargado de Archivo y digitalización de agencia",No,121,2025-08,18-24
+645,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Totonicapán,Momostenango,2025-08-14,2025-12-13,Asesor Financiero,Sí,121,2025-08,18-24
+646,Mujer,20.0,Maya,No especificado,Diversificado completo,Estudiante,Quiché,Chichicastenango,2025-08-14,2025-12-13,Receptor Pagador,Sí,121,2025-08,18-24
+647,Mujer,19.0,Maya,No especificado,Diversificado completo,Estudiante,Quiché,Chichicastenango,2025-08-14,2025-12-13,Receptor Pagador,No,121,2025-08,18-24
+648,Hombre,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Retalhuleu,Retalhleu,2025-08-14,2025-12-13,"
+Encargado de Archivo y digitalización de agencia",No,121,2025-08,18-24
+649,Mujer,21.0,Maya,No especificado,Diversificado completo,Estudiante,Sololá,Solola,2025-08-14,2025-12-13,Receptor pagador,Sí,121,2025-08,18-24
+650,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Olintepeque,2025-08-14,2025-12-13,"
+Asesor Financiero",Sí,121,2025-08,18-24
+651,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Olintepeque,2025-08-14,2025-12-13,"
+Receptor Pagador",Sí,121,2025-08,18-24
+652,Mujer,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quiché,Chinique,2025-08-14,2025-12-13,Asesor Financiero,No,121,2025-08,18-24
+653,Hombre,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-08-14,2025-12-13,Recepcionista,Sí,121,2025-08,18-24
+654,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-08-14,2025-12-13,Operaria agroindustrial,Sí,121,2025-08,18-24
+655,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-08-14,2025-12-13,Asistente de ventas,No,121,2025-08,18-24
+656,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Escuintla,2025-08-14,2025-12-13,Auxiliar Administrativo,Sí,121,2025-08,18-24
+657,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Santa Lucia Cotzumalguapa,2025-08-14,2025-12-13,Auxiliar de Limpieza,Sí,121,2025-08,18-24
+658,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Escuintla,2025-08-14,2025-12-13,Auxiliar Administrativo,No,121,2025-08,18-24
+659,Mujer,20.0,Maya,No especificado,Diversificado completo,Estudiante,Quiché,Chupol,2025-08-14,2025-12-13,Auxiliar Operativo,No,121,2025-08,18-24
+660,Hombre,19.0,Maya,No especificado,Diversificado completo,Estudiante,Sololá,Sololá,2025-08-14,2025-12-13,Auxiliar Operativo Rotativo,No,121,2025-08,18-24
+661,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-08-14,2025-12-13,Auxiliar Operativo,No,121,2025-08,18-24
+662,Hombre,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Comalapa,2025-08-14,2025-12-13,Auxiliar Operativo,No,121,2025-08,18-24
+663,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Sololá,Sololá,2025-08-14,2025-12-13,Auxiliar Operativo Rotativo,No,121,2025-08,18-24
+664,Mujer,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Quetzaltenango,Quetzaltenango,2025-08-14,2025-12-13,Auxiliar de reclutamiento y selección ,Sí,121,2025-08,18-24
+665,Mujer,20.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-14,2025-12-13,Asistente de diseño,Sí,121,2025-08,18-24
+666,Hombre,23.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-14,2025-12-13,Asistente técnico,Sí,121,2025-08,18-24
+667,Mujer,19.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-14,2025-12-13,Auxiliar Contable,No,121,2025-08,18-24
+668,Mujer,22.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-14,2025-12-13,Logistica servicios varios,No,121,2025-08,18-24
+669,Hombre,18.0,Ladino,No especificado,Diversificado completo,Estudiante,Santa Rosa,San Rafael Las Flores,2025-08-14,2025-12-13,Logistica servicios varios,No,121,2025-08,18-24
+670,Hombre,19.0,Maya,No especificado,Diversificado completo,Estudiante,Sololá,Sololá,2025-08-14,2025-12-13,Portero,Sí,121,2025-08,18-24
+671,Mujer,19.0,Maya,No especificado,Diversificado completo,Estudiante,Sololá,Sololá,2025-08-14,2025-12-13,Receptora,Sí,121,2025-08,18-24
+672,Mujer,23.0,Maya,No especificado,Diversificado completo,Estudiante,Sololá,Sololá,2025-08-14,2025-12-13,Receptora,Sí,121,2025-08,18-24
+673,Hombre,22.0,Ladino,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-14,2025-12-13,Asistente de ventas,No,121,2025-08,18-24
+674,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Petén,El Chal,2025-08-14,2025-12-13,Cajera,Sí,121,2025-08,18-24
+675,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-14,2025-12-13,Asistente Patronista,Sí,121,2025-08,18-24
+676,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-14,2025-12-13,Técnico de Impresoras / Fotocopiadoras,Sí,121,2025-08,18-24
+677,Hombre,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-14,2025-12-13,Técnico de Impresoras / Fotocopiadoras,Sí,121,2025-08,18-24
+678,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-14,2025-10-03,Analista de Créditos,No,50,2025-08,18-24
+679,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-14,2025-12-13,Auxiliar de Compras,Sí,121,2025-08,18-24
+680,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Escuintla,2025-08-14,2025-12-13,Dibujante en diseño,No,121,2025-08,18-24
+681,Hombre,23.0,Maya,No especificado,Diversificado completo,Estudiante,Alta Verapaz,Panzós,2025-08-14,2025-12-13,Auxiliar de Reclutamiento agricola,No,121,2025-08,18-24
+682,Hombre,19.0,Maya,No especificado,Diversificado completo,Estudiante,Alta Verapaz,Fray Bartolomé de Las Casas,2025-08-14,2025-12-13,Auxiliar de Nominas,No,121,2025-08,18-24
+683,Hombre,19.0,Maya,No especificado,Diversificado completo,Estudiante,Izabal,El Estor,2025-08-14,2025-12-13,Auxiliar de ingenieria agricola,Sí,121,2025-08,18-24
+684,Mujer,21.0,Maya,No especificado,Diversificado completo,Estudiante,Izabal,El Estor,2025-08-14,2025-12-13,Auxiliar de ingenieria agricola,Sí,121,2025-08,18-24
+685,Hombre,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Izabal,El Estor,2025-08-14,2025-12-13,Auxiliar de bodega agricola,Sí,121,2025-08,18-24
+686,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Izabal,El Estor,2025-08-14,2025-12-13,Auxiliar de Nominas,Sí,121,2025-08,18-24
+687,Mujer,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Izabal,Livingston,2025-08-14,2025-12-13,Auxiliar de Talento Humano,Sí,121,2025-08,18-24
+688,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Santa Rosa,Pueblo Nuevo Viñas,2025-08-14,2025-12-13,Receptor Pagador,Sí,121,2025-08,18-24
+689,Hombre,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Baja Verapaz,Salamá,2025-08-14,2025-09-12,Receptor Pagador,No,29,2025-08,18-24
+690,Mujer,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Santa Rosa,Cuilapa,2025-08-14,2025-09-10,Gestor De Negocios,No,27,2025-08,18-24
+691,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Escuintla,2025-08-14,2025-12-13,Receptor Pagador,Sí,121,2025-08,18-24
+692,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Baja Verapaz,Salamá,2025-08-14,2025-12-13,Receptor Pagador,Sí,121,2025-08,18-24
+693,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,El Tejar,2025-08-14,2025-12-13,Gestor De Negocios,No,121,2025-08,18-24
+694,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Chimaltenango,Patzicia,2025-08-14,2025-12-13,Gestor De Negocios,Sí,121,2025-08,18-24
+695,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Sacatepéquez,Alotenango,2025-08-14,2025-12-13,Receptor Pagador,Sí,121,2025-08,18-24
+696,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Palín,2025-08-14,2025-12-13,Agente De Negocios,Sí,121,2025-08,18-24
+697,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Santa Rosa,Barberena,2025-08-14,2025-12-13,Receptor Pagador,Sí,121,2025-08,18-24
+698,Mujer,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Santa Rosa,Santa Rosa de Lima,2025-08-14,2025-12-13,Receptor Pagador Movil,Sí,121,2025-08,18-24
+699,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Jutiapa,Jutiapa,2025-08-14,2025-12-13,Receptor Pagador,Sí,121,2025-08,18-24
+700,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-14,2025-12-13,Gestor De Negocios Móvil,Sí,121,2025-08,18-24
+701,Mujer,21.0,Mestizo,No especificado,Primaria completa,Estudiante,Guatemala,Guatemala,2025-08-14,2025-12-13,Anfitrion,Sí,121,2025-08,18-24
+702,Hombre,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Villa Nueva,2025-08-14,2025-09-29,Receptor Pagador,No,46,2025-08,18-24
+703,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-14,2025-12-13,Receptor Pagador,Sí,121,2025-08,18-24
+704,Mujer,22.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-14,2025-12-13,Anfitrion,Sí,121,2025-08,18-24
+705,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-14,2025-12-13,Receptor Pagador,Sí,121,2025-08,18-24
+706,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-14,2025-12-13,Receptor Pagador,Sí,121,2025-08,18-24
+707,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-14,2025-12-13,Receptor Pagador Movil,Sí,121,2025-08,18-24
+708,Mujer,25.0,Mestizo,No especificado,Diversificado completo,Estudiante,Huehuetenango,Soloma,2025-08-14,2025-12-13,Agente De Negocios Microfinanzas,Sí,121,2025-08,25-29
+709,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,San Marcos,San Marcos,2025-08-14,2025-12-13,Receptor Pagador,Sí,121,2025-08,18-24
+710,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-14,2025-12-13,Gestor De Negocios,Sí,121,2025-08,18-24
+711,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Guatemala,Guatemala,2025-08-14,2025-12-13,Anfitrion,Sí,121,2025-08,18-24
+712,Mujer,19.0,Mestizo,No especificado,Diversificado completo,Estudiante,Jutiapa,Jutiapa,2025-08-14,2025-12-13,Receptor Pagador,Sí,121,2025-08,18-24
+713,Mujer,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Jutiapa,Jutiapa,2025-08-14,2025-12-13,Gestor De Negocios,Sí,121,2025-08,18-24
+714,Mujer,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Jutiapa,Jutiapa,2025-08-14,2025-12-13,Receptor Pagador,Sí,121,2025-08,18-24
+715,Hombre,21.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Palín,2025-08-14,2025-12-13,Operador,Sí,121,2025-08,18-24
+716,Hombre,25.0,Mestizo,No especificado,No especificado,Estudiante,Escuintla,Palín,2025-08-14,2025-12-13,Operador,No,121,2025-08,25-29
+717,Hombre,20.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Palín,2025-08-14,2025-12-13,Operador,No,121,2025-08,18-24
+718,Hombre,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Palín,2025-08-14,2025-12-13,Operador,No,121,2025-08,18-24
+719,Hombre,24.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Palín,2025-08-14,2025-12-13,Operador,No,121,2025-08,18-24
+720,Hombre,23.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Palín,2025-08-14,2025-12-13,Operador,No,121,2025-08,18-24
+721,Hombre,26.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Palín,2025-08-14,2025-12-13,Operador,Sí,121,2025-08,25-29
+722,Hombre,18.0,Mestizo,No especificado,Diversificado completo,Estudiante,Escuintla,Palín,2025-08-14,2025-12-13,Auxiliar de Limpieza,Sí,121,2025-08,18-24
+723,Mujer,24.0,Mestizo,No especificado,Básico incompleto,Estudiante,Escuintla,Palín,2025-08-14,2025-12-13,Operador,Sí,121,2025-08,18-24
